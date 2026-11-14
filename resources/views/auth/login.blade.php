@@ -44,6 +44,6 @@
         </div>
     </div>
     <script src="{{ asset('js/config.js') }}"></script>
-    <script src="{{ asset('js/auth.js') }}"></script>
+    <script src="{{ asset('js/auth.js') }}?v={{ filemtime(public_path('js/auth.js')) }}"></script>
 </body>
 </html>
